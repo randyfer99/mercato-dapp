@@ -7,6 +7,7 @@ import {
   ShieldCheck,
   TrendingUp,
   Truck,
+  UserPlus,
   Wallet,
   type LucideIcon,
 } from 'lucide-react'
@@ -160,6 +161,12 @@ export function buildDashboardViewModel(
           primary: true,
         },
         {
+          label: t.dashboard.actions.viewCommercialActivity,
+          description: t.dashboard.actions.viewCommercialActivityDescription,
+          href: '/dashboard/supplier-activity',
+          icon: TrendingUp,
+        },
+        {
           label: t.dashboard.actions.manageCompanies,
           description: t.dashboard.actions.manageCompaniesDescription,
           href: '/dashboard/supplier-profile',
@@ -170,6 +177,12 @@ export function buildDashboardViewModel(
           description: t.dashboard.actions.viewActiveDealsDescription,
           href: '/dashboard/deals',
           icon: TrendingUp,
+        },
+        {
+          label: t.dashboard.actions.manageReferrals,
+          description: t.dashboard.actions.manageReferralsDescription,
+          href: '/dashboard/referrals',
+          icon: UserPlus,
         },
         rampAction,
       ]
